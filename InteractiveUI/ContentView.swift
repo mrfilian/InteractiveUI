@@ -20,13 +20,24 @@ struct ContentView: View {
                 .font(.title)
                 .border(Color.gray, width: 1)
             Button("Submit Name") {
+                
                 textTitle = "Welcome, \(name)"
                 name = ""
-                            
+            
+                var body = some View {
+                TextField("Username (email address)", text: $username)
+
             }
             .font(.title2)
             .buttonStyle(.borderedProminent)
             .tint(.orange)
+        
+                
+
+                }
+            
+            }
+            
             
          
 
@@ -35,6 +46,7 @@ struct ContentView: View {
         .padding()
     }
 }
+    
 
 #Preview {
     ContentView()
